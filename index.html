@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hannah Kho Jing En - Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#expertise">Expertise</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact Me</a></li>
+        </ul>
+    </nav>
+
+    <section id="about">
+        <h1>About Me</h1>
+        <div class="content">
+            <p class="intro">
+                Hi, my name is <strong style="color: #5dade2;">Hannah Kho Jing En</strong>. 
+                I am currently pursuing a bachelor degree of software engineering.
+            </p>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <div class="content">
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <i class="fas fa-clock" style="font-size: 2.5rem; color: #5dade2; margin-bottom: 1rem;"></i>
+                    <p><strong>Time</strong> Management</p>
+                </div>
+                <div class="skill-item">
+                    <i class="fas fa-users" style="font-size: 2.5rem; color: #5dade2; margin-bottom: 1rem;"></i>
+                    <p><strong>Leadership</strong> Skill</p>
+                </div>
+                <div class="skill-item">
+                    <i class="fas fa-comments" style="font-size: 2.5rem; color: #5dade2; margin-bottom: 1rem;"></i>
+                    <p><strong>Communication</strong> Skill</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="expertise">
+        <h2>Expertise</h2>
+        <div class="content">
+            <div class="expertise-grid">
+                <div class="expertise-item">HTML</div>
+                <div class="expertise-item">CSS</div>
+                <div class="expertise-item">MySQL</div>
+                <div class="expertise-item">Java</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="content">
+            <div class="project-card">
+                <img src="SocialAwarenessPic.jpg" alt="Social Awareness Project">
+                <a href="https://github.com/Hkhkhkhk1234/social-awareness-project.git" class="project-link" target="_blank">
+                    <i class="fab fa-github"></i> View My Social Awareness Project
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <div class="content">
+            <div class="contact-icons">
+                <div class="contact-icon">
+                    <a href="https://github.com/Hkhkhkhk1234" target="_blank">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <span class="contact-label">GitHub</span>
+                </div>
+                <div class="contact-icon">
+                    <a href="mailto:hannahkje76@gmail.com">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <span class="contact-label">Email</span>
+                </div>
+                <div class="contact-icon">
+                    <a href="https://wa.me/601136355517" target="_blank">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                    <span class="contact-label">WhatsApp</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                const targetSection = document.querySelector(targetId);
+                targetSection.scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+    </script>
+</body>
+</html>
